@@ -1,0 +1,7 @@
+.taste-skill/
+.qa/
+inspiration.md
+node_modules/
+dist/
+.generated/
+.env*

@@ -1,0 +1,9 @@
+.taste-skill/
+.qa/
+node_modules/
+dist/
+.generated/
+assets/app.js
+assets/app.css
+.env*
+.vercel/

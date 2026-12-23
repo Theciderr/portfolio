@@ -1,0 +1,11 @@
+@font-face{font-family:Manrope;src:url(assets/manrope.woff2);font-weight:200 800}
+body{font:500 16px/1.5 Manrope,Arial,sans-serif;margin:0;color:#141412;background:#f6f5ef}
+main{width:min(90%,760px);margin:32px auto 80px}
+nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:46px}
+button{background:#141412;color:white;border:0;padding:12px;font:inherit;cursor:pointer}
+a{color:inherit;text-underline-offset:4px;overflow-wrap:anywhere}
+h1{font:900 clamp(38px,8vw,82px)/1 Arial,sans-serif;text-transform:uppercase;letter-spacing:-.075em;margin:0}
+em{font-style:normal}
+h2{font-size:21px;border-top:1px solid;padding-top:12px;margin:24px 0 6px;letter-spacing:-.035em}
+p{margin:6px 0}small{font-family:monospace}
+@media print{nav{display:none}body{background:white;font-size:10pt}main{width:100%;margin:0}h1{font-size:32pt}h2{font-size:14pt;margin-top:10pt;padding-top:5pt}}
